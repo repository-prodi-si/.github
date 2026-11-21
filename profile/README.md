@@ -19,10 +19,44 @@
 
 ## Technical Components
 
+Monorepo dengan arsitektur **Feature-Driven** yang memisahkan `backend/` (Express + TypeScript + PostgreSQL) dan `frontend/` (Next.js App Router + TypeScript + Tailwind CSS).
+
 ### Frontend
+```text
+frontend/                 # Next.js App Router + Tailwind CSS v4
+    └── src/
+        ├── app/              # Routing ((public), login, admin)
+        ├── features/         # Feature-driven (components, services, views, index.ts)
+        │   ├── landing/
+        │   ├── dashboard/
+        │   ├── catalog/
+        │   ├── e-catalog/
+        │   ├── title-check/
+        │   ├── auth/
+        │   ├── admin-karya/
+        │   └── admin-poster/
+        └── shared/           # Layout, UI, config, api-client, shared types
+```
 ---
 
 ### Backend
+
+```text
+backend/                  # Express + TypeScript + PostgreSQL (pg)
+│   └── src/
+│       ├── config/           # db.ts, env.ts
+│       ├── db/               # init.sql (11 tabel ERD SDD), seed.ts
+│       ├── middlewares/      # auth, upload, error handler
+│       ├── features/         # Feature-driven (routes -> controller -> service)
+│       │   ├── auth/
+│       │   ├── dashboard/
+│       │   ├── catalog/
+│       │   ├── e-catalog/
+│       │   ├── title-check/
+│       │   ├── admin-karya/
+│       │   └── admin-poster/
+│       └── server.ts
+```
 
 ---
 
