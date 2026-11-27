@@ -61,7 +61,7 @@ src/
 ---
 
 ### Backend
-
+```text
 backend/
 ├── scripts/
 │   └── convert-poster-pdf.py             # Utilitas ekstraksi & kompresi batch PDF poster ke WebP
