@@ -23,7 +23,7 @@ Monorepo dengan arsitektur **Feature-Driven** yang memisahkan `backend/` (Expres
 
 ### Frontend
 ```text
-backend/
+frontend/
 ├── public/
 │   └── images/
 │       ├── logo-gunadarma.png             
